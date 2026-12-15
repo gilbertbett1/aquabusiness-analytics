@@ -1,0 +1,11 @@
+# Ignore environment variable files
+.env
+.env.*
+
+# Ignore csv files in the raw data directory
+data/raw/*.csv
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+.vscode/
+.idea/
